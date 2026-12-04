@@ -28,7 +28,7 @@ public class Pilot extends Employee {
         this.flightAssigned = flightAssigned;
     }
 
-    public void
+
 
     @Override
     public String getRole() {
