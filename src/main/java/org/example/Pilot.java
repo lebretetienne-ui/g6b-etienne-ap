@@ -13,6 +13,11 @@ public class Pilot extends Employee {
         this.flightHours = flightHours;
     }
 
+    @Override
+    public String getRole() {
+        return "Pilot";
+    }
+
     public String getLicense() {
         return license;
     }
@@ -28,10 +33,14 @@ public class Pilot extends Employee {
         this.flightAssigned = flightAssigned;
     }
 
-
+    public Flight getFlight(){
+        return this.flightAssigned;
+    }
 
     @Override
-    public String getRole() {
-        return "";
+    public String getInfo(){
+        return super.getInfo()
+                + " | License: " + license
+                + " | Flight: " + flightHours;
     }
 }
