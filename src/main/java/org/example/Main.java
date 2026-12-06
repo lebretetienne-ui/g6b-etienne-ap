@@ -26,7 +26,7 @@ public class Main {
 
         // --- Crew ---
         Pilot pilot = new Pilot("E1", "Martin", "Lyon", "martin@air.fr",
-                "EMP001", LocalDate.of(2018, 5, 10), "ATPL-123", 4500);
+                "EMP001", LocalDate.of(2018, 5, 10));
         CabinCrew steward = new CabinCrew("E2", "Durand", "Nice", "durand@air.fr",
                 "EMP002", LocalDate.of(2021, 3, 1), "First aid");
         pilot.assignFlight(f1);
